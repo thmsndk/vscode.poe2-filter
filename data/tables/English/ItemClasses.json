@@ -131,8 +131,8 @@
   },
   {
     "_index": 26,
-    "Id": "Shield",
-    "Name": "Shields"
+    "Id": "TowerShield",
+    "Name": "Tower Shields"
   },
   {
     "_index": 27,
@@ -461,7 +461,7 @@
   },
   {
     "_index": 92,
-    "Id": "DONOTUSE12",
+    "Id": "Any",
     "Name": ""
   },
   {
@@ -581,12 +581,42 @@
   },
   {
     "_index": 116,
+    "Id": "Targe",
+    "Name": "Targes"
+  },
+  {
+    "_index": 117,
+    "Id": "CrestShield",
+    "Name": "Crest Shields"
+  },
+  {
+    "_index": 118,
     "Id": "BrequelFruit",
     "Name": "Wombgifts"
   },
   {
-    "_index": 117,
+    "_index": 119,
     "Id": "PinnacleKeyStackable",
     "Name": "Pinnacle Keys"
+  },
+  {
+    "_index": 120,
+    "Id": "VisualBowArrow",
+    "Name": ""
+  },
+  {
+    "_index": 121,
+    "Id": "VisualCrossbowBolt",
+    "Name": ""
+  },
+  {
+    "_index": 122,
+    "Id": "AssassinCoin",
+    "Name": "Coin"
+  },
+  {
+    "_index": 123,
+    "Id": "VisualTrapDetonator",
+    "Name": ""
   }
 ]
