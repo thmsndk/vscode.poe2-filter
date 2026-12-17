@@ -38966,7 +38966,7 @@
     "Id": "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1",
     "ItemClass": 23,
     "Name": "Runemastered Studded Boots",
-    "DropLevel": 40
+    "DropLevel": 48
   },
   {
     "_index": 5567,
@@ -40659,7 +40659,7 @@
     "_index": 5808,
     "Id": "Metadata/Items/Currency/ConquerorsReforgeWeaponModTier",
     "ItemClass": 30,
-    "Name": "Crimson Copper",
+    "Name": "Sanguar Resin",
     "DropLevel": 9
   },
   {
@@ -40687,7 +40687,7 @@
     "_index": 5812,
     "Id": "Metadata/Items/Currency/ConquerorsReforgeArmourModTier",
     "ItemClass": 30,
-    "Name": "Crimson Leather",
+    "Name": "Sanguar Thread",
     "DropLevel": 9
   },
   {
@@ -40715,7 +40715,7 @@
     "_index": 5816,
     "Id": "Metadata/Items/Currency/ConquerorsReforgeJewelleryModTier",
     "ItemClass": 30,
-    "Name": "Crimson Silver",
+    "Name": "Sanguar Oil",
     "DropLevel": 9
   },
   {
@@ -40813,14 +40813,14 @@
     "_index": 5830,
     "Id": "Metadata/Items/QuestItems/Gallows/Conquerors/CrimsonIron",
     "ItemClass": 31,
-    "Name": "Crimson Copper",
+    "Name": "Sanguar Resin",
     "DropLevel": 9
   },
   {
     "_index": 5831,
     "Id": "Metadata/Items/Currency/ConquerorsReforgeWeaponLowQuest",
     "ItemClass": 30,
-    "Name": "Crimson Copper",
+    "Name": "Sanguar Resin",
     "DropLevel": 9
   },
   {
