@@ -73,6 +73,46 @@ Show
     );
   });
 
+  test("should parse MinimapIcon -1 without requiring color and shape", () => {
+    const input = `
+Show
+    MinimapIcon -1
+`;
+    const parser = new Parser(input);
+    const ast = parser.parse();
+
+    assert.strictEqual(
+      parser.diagnostics.length,
+      0,
+      `Expected no diagnostics, got: ${parser.diagnostics.map((d) => d.message).join(", ")}`
+    );
+
+    const block = ast.children[0] as BlockNode;
+    const action = block.body[0] as ActionNode;
+
+    assert.strictEqual(action.type, "Action");
+    assert.strictEqual(action.action, ActionType.MinimapIcon);
+    assert.deepStrictEqual(
+      action.values.map((v) => v.value),
+      [-1]
+    );
+  });
+
+  test("should still require color and shape for non-disabled MinimapIcon", () => {
+    const input = `
+Show
+    MinimapIcon 0
+`;
+    const parser = new Parser(input);
+    parser.parse();
+
+    assert.strictEqual(parser.diagnostics.length, 1);
+    assert.strictEqual(
+      parser.diagnostics[0].message,
+      "Action MinimapIcon requires at least 3 parameters, got 1"
+    );
+  });
+
   test("should collect syntax errors", () => {
     const input = `
 Show
