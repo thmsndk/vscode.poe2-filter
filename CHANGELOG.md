@@ -2,6 +2,22 @@
 
 All notable changes to the "poe2-filter" extension will be documented in this file.
 
+## [1.4.0](https://github.com/thmsndk/vscode.poe2-filter/compare/v1.3.0...v1.4.0) (2026-12-25)
+
+
+### ### Added
+
+* update PoE2 data to version 1.0.0.2.8 ([42fa781](https://github.com/thmsndk/vscode.poe2-filter/commit/42fa7811fad2428c2e0e773a744b57f450159c6f))
+* update PoE2 data to version 1.0.0.3.3 ([472543d](https://github.com/thmsndk/vscode.poe2-filter/commit/472543db2f83f14493a80babe42bb4bc05ad47c6))
+* update PoE2 data to version 1.0.0.4 ([1f912d9](https://github.com/thmsndk/vscode.poe2-filter/commit/1f912d98da9ecd059d38aa15954676fd6796251b))
+* update PoE2 data to version 1.0.0.4.3 ([b965b39](https://github.com/thmsndk/vscode.poe2-filter/commit/b965b398f21b85a3307992f294803583543bf1c1))
+* update PoE2 data to version 1.0.1.2.2 ([#177](https://github.com/thmsndk/vscode.poe2-filter/issues/177)) ([233ec17](https://github.com/thmsndk/vscode.poe2-filter/commit/233ec17ce09bd194b5213df80b08a5418583f41b))
+
+
+### ### Fixed
+
+* 🐛 support MinimapIcon -1 disable syntax ([#179](https://github.com/thmsndk/vscode.poe2-filter/issues/179)) ([f1dba09](https://github.com/thmsndk/vscode.poe2-filter/commit/f1dba09b8e8b377e1dd8b5a7939d3bb9c14335a5)), closes [#176](https://github.com/thmsndk/vscode.poe2-filter/issues/176)
+
 ## [1.3.0](https://github.com/thmsndk/vscode.poe2-filter/compare/v1.2.0...v1.3.0) (2026-12-12)
 
 
