@@ -157,10 +157,16 @@ suite("Completion Provider Test Suite", () => {
   });
 
   test("suggests labelled sizes for MinimapIcon's first parameter", () => {
-    assert.deepStrictEqual(labels("    MinimapIcon "), ["0", "1", "2"]);
-    const first = completeAtEnd("    MinimapIcon ")[0];
+    assert.deepStrictEqual(labels("    MinimapIcon "), ["0", "1", "2", "-1"]);
+    const items = completeAtEnd("    MinimapIcon ");
+    const first = items[0];
     assert.strictEqual(first.detail, "Small");
     assert.strictEqual(first.insertText, "0 ");
+    const disable = items[3];
+    assert.strictEqual(disable.label, "-1");
+    assert.strictEqual(disable.detail, "Disable");
+    assert.strictEqual(disable.insertText, "-1");
+    assert.strictEqual(disable.command, undefined);
   });
 
   test("suggests colors then shapes for MinimapIcon parameters", () => {

@@ -469,22 +469,24 @@ export class CompletionProvider {
   }
 
   /**
-   * The three usable MinimapIcon sizes, labelled and kept in size order. After
-   * a size is picked, suggest reopens for the icon colour.
+   * The usable MinimapIcon sizes, labelled and kept in size order, followed by
+   * `-1` to disable an inherited icon. After a positive size is picked, suggest
+   * reopens for the icon colour.
    */
   private minimapSizeItems(): CompletionItem[] {
     const sizes = [
-      { value: "0", detail: "Small" },
-      { value: "1", detail: "Medium" },
-      { value: "2", detail: "Large" },
+      { value: "0", detail: "Small", retrigger: true },
+      { value: "1", detail: "Medium", retrigger: true },
+      { value: "2", detail: "Large", retrigger: true },
+      { value: "-1", detail: "Disable", retrigger: false },
     ];
     return sizes.map((size, index) => ({
       label: size.value,
       detail: size.detail,
       kind: CompletionItemKind.Value,
-      insertText: `${size.value} `,
+      insertText: size.retrigger ? `${size.value} ` : size.value,
       sortText: String(index).padStart(4, "0"),
-      command: TRIGGER_SUGGEST,
+      ...(size.retrigger ? { command: TRIGGER_SUGGEST } : {}),
     }));
   }
 

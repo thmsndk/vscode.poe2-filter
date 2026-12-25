@@ -135,7 +135,7 @@ export const ActionSyntaxMap: Record<ActionType, ActionSyntax> = {
         type: "number",
         required: true,
         range: { min: -1, max: 2 },
-        description: "Icon size (0=Small, 1=Medium, 2=Large)",
+        description: "Icon size (-1=Disable, 0=Small, 1=Medium, 2=Large)",
       },
       {
         name: "Color",

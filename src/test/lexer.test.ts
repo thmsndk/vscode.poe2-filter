@@ -500,4 +500,27 @@ Show
       ]
     );
   });
+
+  test("should tokenize negative integers like MinimapIcon -1", () => {
+    const input = `
+Show
+    MinimapIcon -1
+`;
+
+    const lexer = new Lexer(input);
+    const tokens = [];
+    let token;
+
+    do {
+      token = lexer.nextToken();
+      tokens.push(token);
+    } while (token.type !== "EOF");
+
+    assert.deepStrictEqual(
+      tokens.map((t) => t.type),
+      ["NEWLINE", "SHOW", "NEWLINE", "ACTION", "NUMBER", "NEWLINE", "EOF"]
+    );
+    const numToken = tokens.find((t) => t.type === "NUMBER");
+    assert.strictEqual(numToken?.value, -1);
+  });
 });

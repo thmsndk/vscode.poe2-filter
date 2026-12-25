@@ -46,8 +46,13 @@ export class Lexer {
       return this.readQuotedString();
     }
 
-    // Handle numbers
-    if (/[0-9]/.test(char)) {
+    // Handle numbers (including negative integers such as -1 for MinimapIcon)
+    if (
+      /[0-9]/.test(char) ||
+      (char === "-" &&
+        this.position + 1 < this.source.length &&
+        /[0-9]/.test(this.source[this.position + 1]))
+    ) {
       return this.readNumber();
     }
 
@@ -448,6 +453,12 @@ export class Lexer {
     const startLine = this.line;
     const startColumn = this.column;
 
+    if (this.source[this.position] === "-") {
+      value += "-";
+      this.position++;
+      this.column++;
+    }
+
     while (
       this.position < this.source.length &&
       /[0-9]/.test(this.source[this.position])
@@ -459,7 +470,7 @@ export class Lexer {
 
     return {
       type: "NUMBER",
-      value: parseInt(value),
+      value: parseInt(value, 10),
       start,
       end: this.position,
       line: startLine,

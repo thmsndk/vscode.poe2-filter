@@ -701,12 +701,17 @@ export class Parser {
       parameterIndex++;
     }
 
+    const isDisabled =
+      syntax?.disabledValue !== undefined &&
+      values.length >= 1 &&
+      values[0].value === syntax.disabledValue;
+
     // Validate required parameters. Point at the action keyword itself: by the
     // time the value loop ends, `currentToken` is the trailing NEWLINE whose
     // line already belongs to the next source line.
     const requiredCount =
       syntax?.parameters.filter((p) => p.required).length ?? 0;
-    if (values.length < requiredCount) {
+    if (!isDisabled && values.length < requiredCount) {
       this.addErrorAt(
         `Action ${action} requires at least ${requiredCount} parameters, got ${values.length}`,
         { line, columnStart, columnEnd }
